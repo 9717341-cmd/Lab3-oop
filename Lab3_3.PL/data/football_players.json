@@ -1,0 +1,18 @@
+[
+  {
+    "License": "FP-100200",
+    "Team": "Динамо",
+    "MatchesPlayed": 40,
+    "Goals": 12,
+    "FirstName": "Олег",
+    "LastName": "Мельник"
+  },
+  {
+    "License": "FP-300400",
+    "Team": null,
+    "MatchesPlayed": 8,
+    "Goals": 1,
+    "FirstName": "Тарас",
+    "LastName": "Ткаченко"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "Course": 5,
+    "StudentId": "KB123456",
+    "ServedInArmy": true,
+    "MilitaryId": "АА123456",
+    "RecitedPoems": 2,
+    "FirstName": "Іван",
+    "LastName": "Петренко"
+  },
+  {
+    "Course": 5,
+    "StudentId": "KB654321",
+    "ServedInArmy": false,
+    "MilitaryId": null,
+    "RecitedPoems": 5,
+    "FirstName": "Олена",
+    "LastName": "Коваль"
+  },
+  {
+    "Course": 5,
+    "StudentId": "KB111222",
+    "ServedInArmy": true,
+    "MilitaryId": "ВК778899",
+    "RecitedPoems": 0,
+    "FirstName": "Андрій",
+    "LastName": "Шевчук"
+  },
+  {
+    "Course": 3,
+    "StudentId": "KB333444",
+    "ServedInArmy": true,
+    "MilitaryId": "АБ445566",
+    "RecitedPoems": 1,
+    "FirstName": "Максим",
+    "LastName": "Бондар"
+  },
+  {
+    "Course": 1,
+    "StudentId": "KB555666",
+    "ServedInArmy": false,
+    "MilitaryId": null,
+    "RecitedPoems": 3,
+    "FirstName": "Софія",
+    "LastName": "Мороз"
+  }
+]

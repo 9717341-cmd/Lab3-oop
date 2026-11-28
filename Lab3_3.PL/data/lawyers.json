@@ -1,0 +1,18 @@
+[
+  {
+    "LicenseNumber": "UA12345",
+    "Specialization": "Сімейне право",
+    "CasesWon": 31,
+    "RecitedPoems": 8,
+    "FirstName": "Тетяна",
+    "LastName": "Петренко"
+  },
+  {
+    "LicenseNumber": "UA54321",
+    "Specialization": null,
+    "CasesWon": 9,
+    "RecitedPoems": 0,
+    "FirstName": "Дмитро",
+    "LastName": "Лисенко"
+  }
+]
